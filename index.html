@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harry Potter Characters — HP API</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>⚡ Harry Potter API</h1>
+    <!-- <p class="subtitle">Data from <a href="https://hp-api.onrender.com/" target="_blank" rel="noopener">hp-api.onrender.com</a></p> -->
+    <div class="controls">
+      <select id="viewSelect" aria-label="Select view">
+        <option value="characters">Characters</option>
+        <option value="spells">Spells</option>
+      </select>
+
+      <input id="search" type="search" placeholder="Search characters by name..." aria-label="Search characters" />
+      <select id="houseFilter" aria-label="Filter by house">
+        <option value="all">All Houses</option>
+      </select>
+      <select id="roleFilter" aria-label="Filter by role">
+        <option value="all">All Roles</option>
+        <option value="student">Students</option>
+        <option value="staff">Staff</option>
+      </select>
+      <button id="applySearch" class="btn" type="button" aria-label="Apply search and filters">Search</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="status" class="status">Loading characters…</div>
+    <div id="cards" class="cards" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">API used for this project <a href="https://hp-api.onrender.com/">HP API</a>
+    <h4>ALFREDO O. GONZALES III</h4>
+</footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
