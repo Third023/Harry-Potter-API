@@ -1,25 +1,28 @@
-# Harry Potter Characters (HTML/CSS/JS)
+# Harry Potter API Project
 
-Small frontend that consumes the HP API at https://hp-api.onrender.com/ and displays characters.
+## Overview
+This project is a web application that interacts with a **Harry Potter API** to fetch and display information about characters, spells, houses, and other elements from the Harry Potter universe. It is built using **HTML, CSS, and JavaScript** and demonstrates API consumption and dynamic content rendering on the frontend.
 
-Files:
+---
 
-- `index.html` — main page
-- `styles.css` — styling
-- `script.js` — fetch and UI logic
+## Features
+- **View Harry Potter Characters** with details such as house, role, and species  
+- **View Spells** with names and descriptions  
+- **Filter Characters by House**  
+- **Dynamic Rendering** of API data on the frontend  
+- **Error Handling** for failed API requests  
 
-How to run
+---
 
-- Option 1 (recommended): run a simple local server (PowerShell):
+## Installation
 
-```powershell
-# from the project folder
-python -m http.server 8000; Start-Process "http://localhost:8000"
+1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/harry-potter-api.git
+
 ```
+2. Navigate to the project folder:
 
-- Option 2: open `index.html` directly in a browser. (If fetch fails due to file:// restrictions, use the server above.)
+cd harry-potter-api
 
-Notes
-
-- The UI supports search by name, filter by house, and filter by role (student/staff).
-- No build tools required — pure HTML/CSS/JS.
+3. open index.html
